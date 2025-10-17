@@ -60,7 +60,7 @@ function handleForm(e) {
   inputs.forEach((input) => {
     const valid = validateInput(input);
     if (!valid) {
-      formIsValidValid = false;
+      formIsValid = false;
     }
   });
 
